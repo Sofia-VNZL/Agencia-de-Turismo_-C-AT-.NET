@@ -1,0 +1,48 @@
+﻿@page
+@model Sofia_Castro_DR4_AT.Pages.Mine.ViewNotesModel
+@{
+	ViewData["Title"] = "Sistema de Notas";
+}
+
+
+<h2>Nova Anotação</h2>
+
+<form method="post">
+    <textarea asp-for="NotaTexto" class="form-control" rows="5" placeholder="Digite sua anotação aqui: "></textarea>
+    <br />
+    <button type="submit" class="btn btn-primary">Salvar</button>
+</form>
+
+@if (!string.IsNullOrEmpty(Model.Mensagem))
+{
+    <div class="alert alert-info mt-3">@Model.Mensagem</div>
+}
+
+<hr />
+<h3>Arquivos Salvos</h3>
+
+@if (Model.ArquivosDisponiveis.Any())
+{
+    <ul>
+        @foreach (var arquivo in Model.ArquivosDisponiveis)
+        {
+            <li>
+                <a asp-page="/Mine/ViewNotes" asp-route-nomeArquivo="@arquivo">@arquivo</a>
+            </li>
+        }
+
+    </ul>
+}
+else
+{
+    <p>Nenhuma anotação encontrada.</p>
+}
+
+
+@if (!string.IsNullOrEmpty(Model.ConteudoArquivo))
+{
+    <hr />
+
+    <h4>Conteúdo de @Model.NomeArquivo:</h4>
+    <pre>@Model.ConteudoArquivo</pre>
+}

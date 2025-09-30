@@ -1,0 +1,18 @@
+﻿@page
+@model Sofia_Castro_DR4_AT.Pages.Mine.TesteEventoModel
+@{
+	ViewData["Title"] = "Teste de evento de capacidade";
+}
+<form method="post">
+    <label for="ReservasAtuais">Número atual de reservas:</label>
+    <input asp-for="ReservasAtuais" class="form-control" />
+    <br />
+    <button type="submit" class="btn btn-warning mt-2">Verificar Capacidade</button>
+</form>
+<br />
+@if (!string.IsNullOrEmpty(Model.MensagemEvento))
+{
+    <div class="mt-3 alert alert-danger">
+        <strong>@Model.MensagemEvento</strong>
+    </div>
+}

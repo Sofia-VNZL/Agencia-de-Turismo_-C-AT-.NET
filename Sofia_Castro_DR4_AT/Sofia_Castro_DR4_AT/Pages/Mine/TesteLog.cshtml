@@ -1,0 +1,25 @@
+﻿@page
+@model Sofia_Castro_DR4_AT.Pages.Mine.TesteLogModel
+@{
+	ViewData["Title"] = "Teste de Logs, exercicio 2";
+}
+<h2>Registro de Logs</h2>
+
+<form method="post">
+    <label for="Mensagem">Mensagem de log:</label>
+    <input asp-for="Mensagem" class="form-control" />
+    <br />
+    <button type="submit" class="btn btn-primary mt-2">Registrar</button>
+</form>
+<br /> 
+@if (Model.LogsEmMemoria.Any())
+{
+    <h4 class="mt-4">Logs em memória:</h4>
+    <br />
+    <ul>
+        @foreach (var log in Model.LogsEmMemoria)
+        {
+            <li>@log</li>
+        }
+    </ul>
+}

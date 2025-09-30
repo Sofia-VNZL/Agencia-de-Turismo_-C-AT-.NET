@@ -1,0 +1,75 @@
+﻿@page
+@model Sofia_Castro_DR4_AT.Pages.Mine.IndexModel
+
+@{
+    ViewData["Title"] = "Reservas";
+}
+
+<h1>Index</h1>
+
+<p>
+    <a asp-page="Create">Create New</a>
+</p>
+<table class="table">
+    <thead>
+        <tr>
+            <th>Email do Cliente</th>
+            <th>Título do Pacote</th>
+            <th>Data da Reserva</th>
+            <th>Preço com Desconto</th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var item in Model.Reserva)
+        {
+            var precoComDesconto = Sofia_Castro_DR4_AT.Services.Desconto.AplicarDesconto(item.PacoteTuristico.Preco);
+            <tr>
+                <td>@item.Cliente.Email</td>
+                <td>@item.PacoteTuristico.Titulo</td>
+                <td>@item.DataReserva.ToString("dd/MM/yyyy")</td>
+                <td>R$ @precoComDesconto.ToString("F2")</td>
+                <td>
+                    <a asp-page="./Edit" asp-route-id="@item.Id">Editar</a> |
+                    <a asp-page="./Details" asp-route-id="@item.Id">Detalhes</a> |
+                    <a asp-page="./Delete" asp-route-id="@item.Id">Excluir</a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>
+<br />
+<hr />
+<div class="text-center">
+    <h1 class="display-4">Bem-Vindo a Turismo AT!</h1>
+</div>
+<hr />
+<br />
+<div>
+    <h2>Conheça nossos serviços: </h2>
+    <br />
+    <br />
+    <h4>Consulta de Valores</h4>
+    <a asp-page="/Mine/Desconto" class="btn btn-primary">Cálculo de Desconto</a>
+    <a asp-page="/Mine/TesteLog" class="btn btn-primary">Cálculo de Desconto</a>
+    <a asp-page="/Mine/CalculoReserva" class="btn btn-primary">Cálculo de Reserva</a>
+    <br />
+    <br />
+    <h4>Testes</h4>
+    <a asp-page="/Mine/TesteEvento" class="btn btn-primary">Teste de Evento</a>
+    <br />
+    <br />
+    <h4>Cadastros</h4>
+    <a asp-page="/Mine/CreateReserva" class="btn btn-primary">Cadastrar Reserva</a>
+    <a asp-page="/Mine/CreatePacoteTuristico" class="btn btn-primary">Cadastrar Pacote Turístico</a>
+    <a asp-page="/Mine/CreateDestino" class="btn btn-primary">Cadastrar Destino</a>
+    <br />
+    <br />
+    <h4>Detalhes</h4>
+    <a asp-page="/Mine/ReservaDetails" asp-route-id="1" class="btn btn-primary">Detalhes da Reserva</a>
+    <br />
+    <br />
+    <h4>Notas</h4>
+    <a asp-page="/Mine/ViewNotes" asp-route-id="1" class="btn btn-primary">Escrita e Leitura de Notas</a>
+</div>
+

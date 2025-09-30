@@ -1,0 +1,153 @@
+﻿using System;
+using Microsoft.EntityFrameworkCore.Migrations;
+
+#nullable disable
+
+#pragma warning disable CA1814 // Prefer jagged arrays over multidimensional
+
+namespace Sofia_Castro_DR4_AT.Migrations
+{
+    /// <inheritdoc />
+    public partial class SeedInicial : Migration
+    {
+        /// <inheritdoc />
+        protected override void Up(MigrationBuilder migrationBuilder)
+        {
+            migrationBuilder.CreateTable(
+                name: "Clientes",
+                columns: table => new
+                {
+                    Id = table.Column<int>(type: "INTEGER", nullable: false)
+                        .Annotation("Sqlite:Autoincrement", true),
+                    Nome = table.Column<string>(type: "TEXT", maxLength: 100, nullable: false),
+                    Email = table.Column<string>(type: "TEXT", maxLength: 100, nullable: false)
+                },
+                constraints: table =>
+                {
+                    table.PrimaryKey("PK_Clientes", x => x.Id);
+                });
+
+            migrationBuilder.CreateTable(
+                name: "PacotesTuristicos",
+                columns: table => new
+                {
+                    Id = table.Column<int>(type: "INTEGER", nullable: false)
+                        .Annotation("Sqlite:Autoincrement", true),
+                    Titulo = table.Column<string>(type: "TEXT", nullable: false),
+                    DataInicio = table.Column<DateTime>(type: "TEXT", nullable: false),
+                    CapacidadeMaxima = table.Column<int>(type: "INTEGER", nullable: false),
+                    Preco = table.Column<decimal>(type: "TEXT", nullable: false)
+                },
+                constraints: table =>
+                {
+                    table.PrimaryKey("PK_PacotesTuristicos", x => x.Id);
+                });
+
+            migrationBuilder.CreateTable(
+                name: "Destinos",
+                columns: table => new
+                {
+                    Id = table.Column<int>(type: "INTEGER", nullable: false)
+                        .Annotation("Sqlite:Autoincrement", true),
+                    Nome = table.Column<string>(type: "TEXT", nullable: false),
+                    Pais = table.Column<string>(type: "TEXT", maxLength: 50, nullable: false),
+                    PacoteTuristicoId = table.Column<int>(type: "INTEGER", nullable: true)
+                },
+                constraints: table =>
+                {
+                    table.PrimaryKey("PK_Destinos", x => x.Id);
+                    table.ForeignKey(
+                        name: "FK_Destinos_PacotesTuristicos_PacoteTuristicoId",
+                        column: x => x.PacoteTuristicoId,
+                        principalTable: "PacotesTuristicos",
+                        principalColumn: "Id");
+                });
+
+            migrationBuilder.CreateTable(
+                name: "Reservas",
+                columns: table => new
+                {
+                    Id = table.Column<int>(type: "INTEGER", nullable: false)
+                        .Annotation("Sqlite:Autoincrement", true),
+                    ClienteId = table.Column<int>(type: "INTEGER", nullable: false),
+                    PacoteTuristicoId = table.Column<int>(type: "INTEGER", nullable: false),
+                    DataReserva = table.Column<DateTime>(type: "TEXT", nullable: false)
+                },
+                constraints: table =>
+                {
+                    table.PrimaryKey("PK_Reservas", x => x.Id);
+                    table.ForeignKey(
+                        name: "FK_Reservas_Clientes_ClienteId",
+                        column: x => x.ClienteId,
+                        principalTable: "Clientes",
+                        principalColumn: "Id",
+                        onDelete: ReferentialAction.Cascade);
+                    table.ForeignKey(
+                        name: "FK_Reservas_PacotesTuristicos_PacoteTuristicoId",
+                        column: x => x.PacoteTuristicoId,
+                        principalTable: "PacotesTuristicos",
+                        principalColumn: "Id",
+                        onDelete: ReferentialAction.Cascade);
+                });
+
+            migrationBuilder.InsertData(
+                table: "Clientes",
+                columns: new[] { "Id", "Email", "Nome" },
+                values: new object[,]
+                {
+                    { 1, "ana@email.com", "Ana Souza" },
+                    { 2, "carlos@email.com", "Carlos Lima" }
+                });
+
+            migrationBuilder.InsertData(
+                table: "Destinos",
+                columns: new[] { "Id", "Nome", "PacoteTuristicoId", "Pais" },
+                values: new object[,]
+                {
+                    { 1, "Gramado", null, "Brasil" },
+                    { 2, "Margarita", null, "Venezuela" }
+                });
+
+            migrationBuilder.InsertData(
+                table: "PacotesTuristicos",
+                columns: new[] { "Id", "CapacidadeMaxima", "DataInicio", "Preco", "Titulo" },
+                values: new object[] { 1, 5, new DateTime(2026, 2, 20, 0, 0, 0, 0, DateTimeKind.Unspecified), 1899.90m, "Férias na Serra" });
+
+            migrationBuilder.InsertData(
+                table: "Reservas",
+                columns: new[] { "Id", "ClienteId", "DataReserva", "PacoteTuristicoId" },
+                values: new object[] { 1, 1, new DateTime(2026, 3, 20, 0, 0, 0, 0, DateTimeKind.Unspecified), 1 });
+
+            migrationBuilder.CreateIndex(
+                name: "IX_Destinos_PacoteTuristicoId",
+                table: "Destinos",
+                column: "PacoteTuristicoId");
+
+            migrationBuilder.CreateIndex(
+                name: "IX_Reservas_ClienteId",
+                table: "Reservas",
+                column: "ClienteId");
+
+            migrationBuilder.CreateIndex(
+                name: "IX_Reservas_PacoteTuristicoId",
+                table: "Reservas",
+                column: "PacoteTuristicoId");
+        }
+
+        /// <inheritdoc />
+        protected override void Down(MigrationBuilder migrationBuilder)
+        {
+            migrationBuilder.DropTable(
+                name: "Destinos");
+
+            migrationBuilder.DropTable(
+                name: "Reservas");
+
+            migrationBuilder.DropTable(
+                name: "Clientes");
+
+            migrationBuilder.DropTable(
+                name: "PacotesTuristicos");
+        }
+    }
+}

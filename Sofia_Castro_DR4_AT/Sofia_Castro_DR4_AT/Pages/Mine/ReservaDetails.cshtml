@@ -1,0 +1,26 @@
+﻿@page "{id:int}"
+
+@model Sofia_Castro_DR4_AT.Pages.Mine.ReservaDetailsModel
+@{
+	ViewData["Title"] = "Detalhes da Reserva: ";
+}
+
+
+<h2>Detalhes da Reserva</h2>
+
+@if (Model.Reserva == null)
+{
+    <div class="alert alert-danger">Reserva não encontrada.</div>
+}
+else
+{
+    <ul>
+        <li><strong>ID:</strong> @Model.Reserva.Id</li>
+        <li><strong>Cliente:</strong> @Model.Reserva.Cliente.Nome</li>
+        <li><strong>Pacote:</strong> @Model.Reserva.PacoteTuristico.Titulo</li>
+        <li><strong>Data da Reserva:</strong> @Model.Reserva.DataReserva.ToShortDateString()</li>
+    </ul>
+
+    <p><strong>Preço original:</strong> R$ @Model.Reserva.PacoteTuristico.Preco</p>
+    <p><strong>Preço com desconto:</strong> R$ @Model.ValorComDesconto</p>
+}

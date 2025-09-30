@@ -1,0 +1,26 @@
+﻿@page
+@model Sofia_Castro_DR4_AT.Pages.Mine.CalculoReservaModel
+@{
+	ViewData["Title"] = "Cálculo de Valor da Reserva";
+}
+<form method="post">
+    <div class="mb-3">
+        <label for="Dias">Quantidade de dias:</label>
+        <input asp-for="Dias" class="form-control" />
+    </div>
+    <br />
+    <div class="mb-3">
+        <label for="PrecoDiaria">Preço da diária:</label>
+        <input asp-for="PrecoDiaria" class="form-control" />
+    </div>
+    <br />
+    <br />
+    <button type="submit" class="btn btn-success">Calcular</button>
+</form>
+<br />
+@if (Model.ValorTotal > 0)
+{
+    <div class="mt-4">
+        <strong>Valor total da reserva: R$ @Model.ValorTotal</strong>
+    </div>
+}

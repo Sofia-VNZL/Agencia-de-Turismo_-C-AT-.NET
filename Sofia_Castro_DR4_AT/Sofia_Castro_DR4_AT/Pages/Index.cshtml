@@ -1,0 +1,24 @@
+﻿@page
+@model IndexModel
+@{
+    ViewData["Title"] = "Home page";
+}
+
+<h1>Bem-vindo</h1>
+
+<p>Este é o sistema de reservas turísticas.</p>
+
+@if (User.Identity.IsAuthenticated)
+{
+    <p>
+        <a asp-page="/Mine/Index" class="btn btn-primary">Acessar Serviços</a>
+    </p>
+}
+else
+{
+    <p>
+        <a asp-page="/Mine/Login" class="btn btn-warning">Fazer Login</a>
+    </p>
+}
+
+

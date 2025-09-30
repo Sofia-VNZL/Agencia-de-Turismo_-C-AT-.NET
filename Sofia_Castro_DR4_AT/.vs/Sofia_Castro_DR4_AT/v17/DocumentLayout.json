@@ -1,0 +1,821 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Admin\\Desktop\\ESTUDOS\\C#\\Sofia_Castro_DR4_AT\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{49A21E1A-BA4D-49AA-9B56-774F4A0F99D7}|Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT.csproj|c:\\users\\admin\\desktop\\estudos\\c#\\sofia_castro_dr4_at\\sofia_castro_dr4_at\\pages\\mine\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{49A21E1A-BA4D-49AA-9B56-774F4A0F99D7}|Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT.csproj|solutionrelative:sofia_castro_dr4_at\\pages\\mine\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49A21E1A-BA4D-49AA-9B56-774F4A0F99D7}|Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT.csproj|c:\\users\\admin\\desktop\\estudos\\c#\\sofia_castro_dr4_at\\sofia_castro_dr4_at\\pages\\mine\\delete.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{49A21E1A-BA4D-49AA-9B56-774F4A0F99D7}|Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT.csproj|solutionrelative:sofia_castro_dr4_at\\pages\\mine\\delete.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49A21E1A-BA4D-49AA-9B56-774F4A0F99D7}|Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT.csproj|c:\\users\\admin\\desktop\\estudos\\c#\\sofia_castro_dr4_at\\sofia_castro_dr4_at\\pages\\mine\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{49A21E1A-BA4D-49AA-9B56-774F4A0F99D7}|Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT.csproj|solutionrelative:sofia_castro_dr4_at\\pages\\mine\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49A21E1A-BA4D-49AA-9B56-774F4A0F99D7}|Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT.csproj|c:\\users\\admin\\desktop\\estudos\\c#\\sofia_castro_dr4_at\\sofia_castro_dr4_at\\pages\\mine\\details.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{49A21E1A-BA4D-49AA-9B56-774F4A0F99D7}|Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT.csproj|solutionrelative:sofia_castro_dr4_at\\pages\\mine\\details.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49A21E1A-BA4D-49AA-9B56-774F4A0F99D7}|Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT.csproj|c:\\users\\admin\\desktop\\estudos\\c#\\sofia_castro_dr4_at\\sofia_castro_dr4_at\\pages\\mine\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{49A21E1A-BA4D-49AA-9B56-774F4A0F99D7}|Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT.csproj|solutionrelative:sofia_castro_dr4_at\\pages\\mine\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49A21E1A-BA4D-49AA-9B56-774F4A0F99D7}|Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT.csproj|c:\\users\\admin\\desktop\\estudos\\c#\\sofia_castro_dr4_at\\sofia_castro_dr4_at\\pages\\mine\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{49A21E1A-BA4D-49AA-9B56-774F4A0F99D7}|Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT.csproj|solutionrelative:sofia_castro_dr4_at\\pages\\mine\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49A21E1A-BA4D-49AA-9B56-774F4A0F99D7}|Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT.csproj|c:\\users\\admin\\desktop\\estudos\\c#\\sofia_castro_dr4_at\\sofia_castro_dr4_at\\models\\reserva.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{49A21E1A-BA4D-49AA-9B56-774F4A0F99D7}|Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT.csproj|solutionrelative:sofia_castro_dr4_at\\models\\reserva.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49A21E1A-BA4D-49AA-9B56-774F4A0F99D7}|Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT.csproj|c:\\users\\admin\\desktop\\estudos\\c#\\sofia_castro_dr4_at\\sofia_castro_dr4_at\\pages\\mine\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{49A21E1A-BA4D-49AA-9B56-774F4A0F99D7}|Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT.csproj|solutionrelative:sofia_castro_dr4_at\\pages\\mine\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49A21E1A-BA4D-49AA-9B56-774F4A0F99D7}|Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT.csproj|c:\\users\\admin\\desktop\\estudos\\c#\\sofia_castro_dr4_at\\sofia_castro_dr4_at\\pages\\mine\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{49A21E1A-BA4D-49AA-9B56-774F4A0F99D7}|Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT.csproj|solutionrelative:sofia_castro_dr4_at\\pages\\mine\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49A21E1A-BA4D-49AA-9B56-774F4A0F99D7}|Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT.csproj|c:\\users\\admin\\desktop\\estudos\\c#\\sofia_castro_dr4_at\\sofia_castro_dr4_at\\pages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{49A21E1A-BA4D-49AA-9B56-774F4A0F99D7}|Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT.csproj|solutionrelative:sofia_castro_dr4_at\\pages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49A21E1A-BA4D-49AA-9B56-774F4A0F99D7}|Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT.csproj|c:\\users\\admin\\desktop\\estudos\\c#\\sofia_castro_dr4_at\\sofia_castro_dr4_at\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{49A21E1A-BA4D-49AA-9B56-774F4A0F99D7}|Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT.csproj|solutionrelative:sofia_castro_dr4_at\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49A21E1A-BA4D-49AA-9B56-774F4A0F99D7}|Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT.csproj|c:\\users\\admin\\desktop\\estudos\\c#\\sofia_castro_dr4_at\\sofia_castro_dr4_at\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{49A21E1A-BA4D-49AA-9B56-774F4A0F99D7}|Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT.csproj|solutionrelative:sofia_castro_dr4_at\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49A21E1A-BA4D-49AA-9B56-774F4A0F99D7}|Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT.csproj|c:\\users\\admin\\desktop\\estudos\\c#\\sofia_castro_dr4_at\\sofia_castro_dr4_at\\migrations\\agenciaturismocontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{49A21E1A-BA4D-49AA-9B56-774F4A0F99D7}|Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT.csproj|solutionrelative:sofia_castro_dr4_at\\migrations\\agenciaturismocontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49A21E1A-BA4D-49AA-9B56-774F4A0F99D7}|Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT.csproj|c:\\users\\admin\\desktop\\estudos\\c#\\sofia_castro_dr4_at\\sofia_castro_dr4_at\\migrations\\20250930011819_seedinicial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{49A21E1A-BA4D-49AA-9B56-774F4A0F99D7}|Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT.csproj|solutionrelative:sofia_castro_dr4_at\\migrations\\20250930011819_seedinicial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49A21E1A-BA4D-49AA-9B56-774F4A0F99D7}|Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT.csproj|c:\\users\\admin\\desktop\\estudos\\c#\\sofia_castro_dr4_at\\sofia_castro_dr4_at\\data\\agenciaturismocontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{49A21E1A-BA4D-49AA-9B56-774F4A0F99D7}|Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT.csproj|solutionrelative:sofia_castro_dr4_at\\data\\agenciaturismocontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49A21E1A-BA4D-49AA-9B56-774F4A0F99D7}|Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT.csproj|c:\\users\\admin\\desktop\\estudos\\c#\\sofia_castro_dr4_at\\sofia_castro_dr4_at\\pages\\mine\\login.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{49A21E1A-BA4D-49AA-9B56-774F4A0F99D7}|Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT.csproj|solutionrelative:sofia_castro_dr4_at\\pages\\mine\\login.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49A21E1A-BA4D-49AA-9B56-774F4A0F99D7}|Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT.csproj|c:\\users\\admin\\desktop\\estudos\\c#\\sofia_castro_dr4_at\\sofia_castro_dr4_at\\pages\\mine\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{49A21E1A-BA4D-49AA-9B56-774F4A0F99D7}|Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT.csproj|solutionrelative:sofia_castro_dr4_at\\pages\\mine\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49A21E1A-BA4D-49AA-9B56-774F4A0F99D7}|Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT.csproj|c:\\users\\admin\\desktop\\estudos\\c#\\sofia_castro_dr4_at\\sofia_castro_dr4_at\\pages\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{49A21E1A-BA4D-49AA-9B56-774F4A0F99D7}|Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT.csproj|solutionrelative:sofia_castro_dr4_at\\pages\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49A21E1A-BA4D-49AA-9B56-774F4A0F99D7}|Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT.csproj|c:\\users\\admin\\desktop\\estudos\\c#\\sofia_castro_dr4_at\\sofia_castro_dr4_at\\pages\\mine\\edit.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{49A21E1A-BA4D-49AA-9B56-774F4A0F99D7}|Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT.csproj|solutionrelative:sofia_castro_dr4_at\\pages\\mine\\edit.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49A21E1A-BA4D-49AA-9B56-774F4A0F99D7}|Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT.csproj|c:\\users\\admin\\desktop\\estudos\\c#\\sofia_castro_dr4_at\\sofia_castro_dr4_at\\models\\usuariologin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{49A21E1A-BA4D-49AA-9B56-774F4A0F99D7}|Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT.csproj|solutionrelative:sofia_castro_dr4_at\\models\\usuariologin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49A21E1A-BA4D-49AA-9B56-774F4A0F99D7}|Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT.csproj|c:\\users\\admin\\desktop\\estudos\\c#\\sofia_castro_dr4_at\\sofia_castro_dr4_at\\pages\\mine\\create.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{49A21E1A-BA4D-49AA-9B56-774F4A0F99D7}|Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT.csproj|solutionrelative:sofia_castro_dr4_at\\pages\\mine\\create.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49A21E1A-BA4D-49AA-9B56-774F4A0F99D7}|Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT.csproj|c:\\users\\admin\\desktop\\estudos\\c#\\sofia_castro_dr4_at\\sofia_castro_dr4_at\\models\\destino.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{49A21E1A-BA4D-49AA-9B56-774F4A0F99D7}|Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT.csproj|solutionrelative:sofia_castro_dr4_at\\models\\destino.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49A21E1A-BA4D-49AA-9B56-774F4A0F99D7}|Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT.csproj|c:\\users\\admin\\desktop\\estudos\\c#\\sofia_castro_dr4_at\\sofia_castro_dr4_at\\models\\pacoteturistico.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{49A21E1A-BA4D-49AA-9B56-774F4A0F99D7}|Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT.csproj|solutionrelative:sofia_castro_dr4_at\\models\\pacoteturistico.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49A21E1A-BA4D-49AA-9B56-774F4A0F99D7}|Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT.csproj|c:\\users\\admin\\desktop\\estudos\\c#\\sofia_castro_dr4_at\\sofia_castro_dr4_at\\models\\cliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{49A21E1A-BA4D-49AA-9B56-774F4A0F99D7}|Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT.csproj|solutionrelative:sofia_castro_dr4_at\\models\\cliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49A21E1A-BA4D-49AA-9B56-774F4A0F99D7}|Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT.csproj|c:\\users\\admin\\desktop\\estudos\\c#\\sofia_castro_dr4_at\\sofia_castro_dr4_at\\pages\\mine\\reservadetails.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{49A21E1A-BA4D-49AA-9B56-774F4A0F99D7}|Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT.csproj|solutionrelative:sofia_castro_dr4_at\\pages\\mine\\reservadetails.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49A21E1A-BA4D-49AA-9B56-774F4A0F99D7}|Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT.csproj|c:\\users\\admin\\desktop\\estudos\\c#\\sofia_castro_dr4_at\\sofia_castro_dr4_at\\pages\\mine\\reservadetails.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{49A21E1A-BA4D-49AA-9B56-774F4A0F99D7}|Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT.csproj|solutionrelative:sofia_castro_dr4_at\\pages\\mine\\reservadetails.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49A21E1A-BA4D-49AA-9B56-774F4A0F99D7}|Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT.csproj|c:\\users\\admin\\desktop\\estudos\\c#\\sofia_castro_dr4_at\\sofia_castro_dr4_at\\services\\desconto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{49A21E1A-BA4D-49AA-9B56-774F4A0F99D7}|Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT.csproj|solutionrelative:sofia_castro_dr4_at\\services\\desconto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49A21E1A-BA4D-49AA-9B56-774F4A0F99D7}|Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT.csproj|c:\\users\\admin\\desktop\\estudos\\c#\\sofia_castro_dr4_at\\sofia_castro_dr4_at\\pages\\mine\\testeevento.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{49A21E1A-BA4D-49AA-9B56-774F4A0F99D7}|Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT.csproj|solutionrelative:sofia_castro_dr4_at\\pages\\mine\\testeevento.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49A21E1A-BA4D-49AA-9B56-774F4A0F99D7}|Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT.csproj|c:\\users\\admin\\desktop\\estudos\\c#\\sofia_castro_dr4_at\\sofia_castro_dr4_at\\wwwroot\\files\\reservas.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{49A21E1A-BA4D-49AA-9B56-774F4A0F99D7}|Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT.csproj|solutionrelative:sofia_castro_dr4_at\\wwwroot\\files\\reservas.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49A21E1A-BA4D-49AA-9B56-774F4A0F99D7}|Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT.csproj|c:\\users\\admin\\desktop\\estudos\\c#\\sofia_castro_dr4_at\\sofia_castro_dr4_at\\services\\logger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{49A21E1A-BA4D-49AA-9B56-774F4A0F99D7}|Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT.csproj|solutionrelative:sofia_castro_dr4_at\\services\\logger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49A21E1A-BA4D-49AA-9B56-774F4A0F99D7}|Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT.csproj|c:\\users\\admin\\desktop\\estudos\\c#\\sofia_castro_dr4_at\\sofia_castro_dr4_at\\wwwroot\\files\\nota_20250929_224258.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{49A21E1A-BA4D-49AA-9B56-774F4A0F99D7}|Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT.csproj|solutionrelative:sofia_castro_dr4_at\\wwwroot\\files\\nota_20250929_224258.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49A21E1A-BA4D-49AA-9B56-774F4A0F99D7}|Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT.csproj|c:\\users\\admin\\desktop\\estudos\\c#\\sofia_castro_dr4_at\\sofia_castro_dr4_at\\pages\\mine\\testelog.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{49A21E1A-BA4D-49AA-9B56-774F4A0F99D7}|Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT.csproj|solutionrelative:sofia_castro_dr4_at\\pages\\mine\\testelog.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49A21E1A-BA4D-49AA-9B56-774F4A0F99D7}|Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT.csproj|c:\\users\\admin\\desktop\\estudos\\c#\\sofia_castro_dr4_at\\sofia_castro_dr4_at\\pages\\mine\\testelog.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{49A21E1A-BA4D-49AA-9B56-774F4A0F99D7}|Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT.csproj|solutionrelative:sofia_castro_dr4_at\\pages\\mine\\testelog.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49A21E1A-BA4D-49AA-9B56-774F4A0F99D7}|Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT.csproj|c:\\users\\admin\\desktop\\estudos\\c#\\sofia_castro_dr4_at\\sofia_castro_dr4_at\\pages\\mine\\createreserva.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{49A21E1A-BA4D-49AA-9B56-774F4A0F99D7}|Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT.csproj|solutionrelative:sofia_castro_dr4_at\\pages\\mine\\createreserva.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49A21E1A-BA4D-49AA-9B56-774F4A0F99D7}|Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT.csproj|c:\\users\\admin\\desktop\\estudos\\c#\\sofia_castro_dr4_at\\sofia_castro_dr4_at\\pages\\mine\\createreserva.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{49A21E1A-BA4D-49AA-9B56-774F4A0F99D7}|Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT.csproj|solutionrelative:sofia_castro_dr4_at\\pages\\mine\\createreserva.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49A21E1A-BA4D-49AA-9B56-774F4A0F99D7}|Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT.csproj|c:\\users\\admin\\desktop\\estudos\\c#\\sofia_castro_dr4_at\\sofia_castro_dr4_at\\pages\\mine\\viewnotes.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{49A21E1A-BA4D-49AA-9B56-774F4A0F99D7}|Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT.csproj|solutionrelative:sofia_castro_dr4_at\\pages\\mine\\viewnotes.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49A21E1A-BA4D-49AA-9B56-774F4A0F99D7}|Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT.csproj|c:\\users\\admin\\desktop\\estudos\\c#\\sofia_castro_dr4_at\\sofia_castro_dr4_at\\pages\\mine\\viewnotes.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{49A21E1A-BA4D-49AA-9B56-774F4A0F99D7}|Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT.csproj|solutionrelative:sofia_castro_dr4_at\\pages\\mine\\viewnotes.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49A21E1A-BA4D-49AA-9B56-774F4A0F99D7}|Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT.csproj|c:\\users\\admin\\desktop\\estudos\\c#\\sofia_castro_dr4_at\\sofia_castro_dr4_at\\pages\\mine\\createpacoteturistico.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{49A21E1A-BA4D-49AA-9B56-774F4A0F99D7}|Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT.csproj|solutionrelative:sofia_castro_dr4_at\\pages\\mine\\createpacoteturistico.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49A21E1A-BA4D-49AA-9B56-774F4A0F99D7}|Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT.csproj|c:\\users\\admin\\desktop\\estudos\\c#\\sofia_castro_dr4_at\\sofia_castro_dr4_at\\pages\\mine\\createpacoteturistico.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{49A21E1A-BA4D-49AA-9B56-774F4A0F99D7}|Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT.csproj|solutionrelative:sofia_castro_dr4_at\\pages\\mine\\createpacoteturistico.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49A21E1A-BA4D-49AA-9B56-774F4A0F99D7}|Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT.csproj|c:\\users\\admin\\desktop\\estudos\\c#\\sofia_castro_dr4_at\\sofia_castro_dr4_at\\pages\\mine\\createdestino.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{49A21E1A-BA4D-49AA-9B56-774F4A0F99D7}|Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT.csproj|solutionrelative:sofia_castro_dr4_at\\pages\\mine\\createdestino.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49A21E1A-BA4D-49AA-9B56-774F4A0F99D7}|Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT.csproj|c:\\users\\admin\\desktop\\estudos\\c#\\sofia_castro_dr4_at\\sofia_castro_dr4_at\\pages\\mine\\createdestino.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{49A21E1A-BA4D-49AA-9B56-774F4A0F99D7}|Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT.csproj|solutionrelative:sofia_castro_dr4_at\\pages\\mine\\createdestino.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49A21E1A-BA4D-49AA-9B56-774F4A0F99D7}|Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT.csproj|c:\\users\\admin\\desktop\\estudos\\c#\\sofia_castro_dr4_at\\sofia_castro_dr4_at\\pages\\mine\\testeevento.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{49A21E1A-BA4D-49AA-9B56-774F4A0F99D7}|Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT.csproj|solutionrelative:sofia_castro_dr4_at\\pages\\mine\\testeevento.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49A21E1A-BA4D-49AA-9B56-774F4A0F99D7}|Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT.csproj|c:\\users\\admin\\desktop\\estudos\\c#\\sofia_castro_dr4_at\\sofia_castro_dr4_at\\pages\\mine\\calculoreserva.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{49A21E1A-BA4D-49AA-9B56-774F4A0F99D7}|Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT.csproj|solutionrelative:sofia_castro_dr4_at\\pages\\mine\\calculoreserva.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49A21E1A-BA4D-49AA-9B56-774F4A0F99D7}|Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT.csproj|c:\\users\\admin\\desktop\\estudos\\c#\\sofia_castro_dr4_at\\sofia_castro_dr4_at\\pages\\mine\\calculoreserva.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{49A21E1A-BA4D-49AA-9B56-774F4A0F99D7}|Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT.csproj|solutionrelative:sofia_castro_dr4_at\\pages\\mine\\calculoreserva.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49A21E1A-BA4D-49AA-9B56-774F4A0F99D7}|Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT.csproj|c:\\users\\admin\\desktop\\estudos\\c#\\sofia_castro_dr4_at\\sofia_castro_dr4_at\\services\\calculadorareserva.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{49A21E1A-BA4D-49AA-9B56-774F4A0F99D7}|Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT.csproj|solutionrelative:sofia_castro_dr4_at\\services\\calculadorareserva.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49A21E1A-BA4D-49AA-9B56-774F4A0F99D7}|Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT.csproj|c:\\users\\admin\\desktop\\estudos\\c#\\sofia_castro_dr4_at\\sofia_castro_dr4_at\\pages\\mine\\desconto.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{49A21E1A-BA4D-49AA-9B56-774F4A0F99D7}|Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT.csproj|solutionrelative:sofia_castro_dr4_at\\pages\\mine\\desconto.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49A21E1A-BA4D-49AA-9B56-774F4A0F99D7}|Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT.csproj|c:\\users\\admin\\desktop\\estudos\\c#\\sofia_castro_dr4_at\\sofia_castro_dr4_at\\pages\\mine\\desconto.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{49A21E1A-BA4D-49AA-9B56-774F4A0F99D7}|Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT.csproj|solutionrelative:sofia_castro_dr4_at\\pages\\mine\\desconto.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49A21E1A-BA4D-49AA-9B56-774F4A0F99D7}|Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT.csproj|c:\\users\\admin\\desktop\\estudos\\c#\\sofia_castro_dr4_at\\sofia_castro_dr4_at\\pages\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{49A21E1A-BA4D-49AA-9B56-774F4A0F99D7}|Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT.csproj|solutionrelative:sofia_castro_dr4_at\\pages\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49A21E1A-BA4D-49AA-9B56-774F4A0F99D7}|Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT.csproj|c:\\users\\admin\\desktop\\estudos\\c#\\sofia_castro_dr4_at\\sofia_castro_dr4_at\\pages\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{49A21E1A-BA4D-49AA-9B56-774F4A0F99D7}|Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT.csproj|solutionrelative:sofia_castro_dr4_at\\pages\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49A21E1A-BA4D-49AA-9B56-774F4A0F99D7}|Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT.csproj|c:\\users\\admin\\desktop\\estudos\\c#\\sofia_castro_dr4_at\\sofia_castro_dr4_at\\pages\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{49A21E1A-BA4D-49AA-9B56-774F4A0F99D7}|Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT.csproj|solutionrelative:sofia_castro_dr4_at\\pages\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\ESTUDOS\\C#\\Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT\\Pages\\Mine\\Details.cshtml",
+              "RelativeDocumentMoniker": "Sofia_Castro_DR4_AT\\Pages\\Mine\\Details.cshtml",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\ESTUDOS\\C#\\Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT\\Pages\\Mine\\Details.cshtml",
+              "RelativeToolTip": "Sofia_Castro_DR4_AT\\Pages\\Mine\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-30T02:45:26.335Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Details.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\ESTUDOS\\C#\\Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT\\Pages\\Mine\\Details.cshtml.cs",
+              "RelativeDocumentMoniker": "Sofia_Castro_DR4_AT\\Pages\\Mine\\Details.cshtml.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\ESTUDOS\\C#\\Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT\\Pages\\Mine\\Details.cshtml.cs",
+              "RelativeToolTip": "Sofia_Castro_DR4_AT\\Pages\\Mine\\Details.cshtml.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAC8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T02:45:26.413Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\ESTUDOS\\C#\\Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT\\Pages\\Mine\\Delete.cshtml",
+              "RelativeDocumentMoniker": "Sofia_Castro_DR4_AT\\Pages\\Mine\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\ESTUDOS\\C#\\Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT\\Pages\\Mine\\Delete.cshtml",
+              "RelativeToolTip": "Sofia_Castro_DR4_AT\\Pages\\Mine\\Delete.cshtml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABEAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-30T02:45:26.505Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Delete.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\ESTUDOS\\C#\\Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT\\Pages\\Mine\\Delete.cshtml.cs",
+              "RelativeDocumentMoniker": "Sofia_Castro_DR4_AT\\Pages\\Mine\\Delete.cshtml.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\ESTUDOS\\C#\\Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT\\Pages\\Mine\\Delete.cshtml.cs",
+              "RelativeToolTip": "Sofia_Castro_DR4_AT\\Pages\\Mine\\Delete.cshtml.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAA3wCgAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T02:45:26.586Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\ESTUDOS\\C#\\Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT\\Pages\\Mine\\Create.cshtml",
+              "RelativeDocumentMoniker": "Sofia_Castro_DR4_AT\\Pages\\Mine\\Create.cshtml",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\ESTUDOS\\C#\\Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT\\Pages\\Mine\\Create.cshtml",
+              "RelativeToolTip": "Sofia_Castro_DR4_AT\\Pages\\Mine\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-30T02:45:25.923Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\ESTUDOS\\C#\\Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT\\Pages\\Mine\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Sofia_Castro_DR4_AT\\Pages\\Mine\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\ESTUDOS\\C#\\Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT\\Pages\\Mine\\Edit.cshtml",
+              "RelativeToolTip": "Sofia_Castro_DR4_AT\\Pages\\Mine\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-30T02:45:26.156Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Reserva.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\ESTUDOS\\C#\\Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT\\Models\\Reserva.cs",
+              "RelativeDocumentMoniker": "Sofia_Castro_DR4_AT\\Models\\Reserva.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\ESTUDOS\\C#\\Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT\\Models\\Reserva.cs",
+              "RelativeToolTip": "Sofia_Castro_DR4_AT\\Models\\Reserva.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAwwCIAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-28T18:51:13.75Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\ESTUDOS\\C#\\Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT\\Pages\\Mine\\Login.cshtml",
+              "RelativeDocumentMoniker": "Sofia_Castro_DR4_AT\\Pages\\Mine\\Login.cshtml",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\ESTUDOS\\C#\\Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT\\Pages\\Mine\\Login.cshtml",
+              "RelativeToolTip": "Sofia_Castro_DR4_AT\\Pages\\Mine\\Login.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-30T03:07:13.423Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\ESTUDOS\\C#\\Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT\\Pages\\Mine\\Index.cshtml",
+              "RelativeDocumentMoniker": "Sofia_Castro_DR4_AT\\Pages\\Mine\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\ESTUDOS\\C#\\Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT\\Pages\\Mine\\Index.cshtml",
+              "RelativeToolTip": "Sofia_Castro_DR4_AT\\Pages\\Mine\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEQAAABbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-30T02:45:26.738Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\ESTUDOS\\C#\\Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT\\Pages\\Index.cshtml",
+              "RelativeDocumentMoniker": "Sofia_Castro_DR4_AT\\Pages\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\ESTUDOS\\C#\\Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT\\Pages\\Index.cshtml",
+              "RelativeToolTip": "Sofia_Castro_DR4_AT\\Pages\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-29T00:14:48.411Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\ESTUDOS\\C#\\Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT\\Program.cs",
+              "RelativeDocumentMoniker": "Sofia_Castro_DR4_AT\\Program.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\ESTUDOS\\C#\\Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT\\Program.cs",
+              "RelativeToolTip": "Sofia_Castro_DR4_AT\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-29T00:34:33.242Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\ESTUDOS\\C#\\Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT\\appsettings.json",
+              "RelativeDocumentMoniker": "Sofia_Castro_DR4_AT\\appsettings.json",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\ESTUDOS\\C#\\Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT\\appsettings.json",
+              "RelativeToolTip": "Sofia_Castro_DR4_AT\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-29T00:35:36.623Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "AgenciaTurismoContextModelSnapshot.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\ESTUDOS\\C#\\Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT\\Migrations\\AgenciaTurismoContextModelSnapshot.cs",
+              "RelativeDocumentMoniker": "Sofia_Castro_DR4_AT\\Migrations\\AgenciaTurismoContextModelSnapshot.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\ESTUDOS\\C#\\Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT\\Migrations\\AgenciaTurismoContextModelSnapshot.cs",
+              "RelativeToolTip": "Sofia_Castro_DR4_AT\\Migrations\\AgenciaTurismoContextModelSnapshot.cs",
+              "ViewState": "AgIAAIYAAAAAAAAAAAAgwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T03:59:39.739Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "20250930011819_SeedInicial.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\ESTUDOS\\C#\\Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT\\Migrations\\20250930011819_SeedInicial.cs",
+              "RelativeDocumentMoniker": "Sofia_Castro_DR4_AT\\Migrations\\20250930011819_SeedInicial.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\ESTUDOS\\C#\\Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT\\Migrations\\20250930011819_SeedInicial.cs",
+              "RelativeToolTip": "Sofia_Castro_DR4_AT\\Migrations\\20250930011819_SeedInicial.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T03:59:37.431Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "AgenciaTurismoContext.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\ESTUDOS\\C#\\Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT\\Data\\AgenciaTurismoContext.cs",
+              "RelativeDocumentMoniker": "Sofia_Castro_DR4_AT\\Data\\AgenciaTurismoContext.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\ESTUDOS\\C#\\Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT\\Data\\AgenciaTurismoContext.cs",
+              "RelativeToolTip": "Sofia_Castro_DR4_AT\\Data\\AgenciaTurismoContext.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAADwv0EAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-29T00:33:25.848Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Index.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\ESTUDOS\\C#\\Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT\\Pages\\Mine\\Index.cshtml.cs",
+              "RelativeDocumentMoniker": "Sofia_Castro_DR4_AT\\Pages\\Mine\\Index.cshtml.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\ESTUDOS\\C#\\Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT\\Pages\\Mine\\Index.cshtml.cs",
+              "RelativeToolTip": "Sofia_Castro_DR4_AT\\Pages\\Mine\\Index.cshtml.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T02:45:26.815Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Login.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\ESTUDOS\\C#\\Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT\\Pages\\Mine\\Login.cshtml.cs",
+              "RelativeDocumentMoniker": "Sofia_Castro_DR4_AT\\Pages\\Mine\\Login.cshtml.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\ESTUDOS\\C#\\Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT\\Pages\\Mine\\Login.cshtml.cs",
+              "RelativeToolTip": "Sofia_Castro_DR4_AT\\Pages\\Mine\\Login.cshtml.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAYwBoAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T03:07:18.654Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Index.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\ESTUDOS\\C#\\Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT\\Pages\\Index.cshtml.cs",
+              "RelativeDocumentMoniker": "Sofia_Castro_DR4_AT\\Pages\\Index.cshtml.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\ESTUDOS\\C#\\Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT\\Pages\\Index.cshtml.cs",
+              "RelativeToolTip": "Sofia_Castro_DR4_AT\\Pages\\Index.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-29T00:16:05.955Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Edit.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\ESTUDOS\\C#\\Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT\\Pages\\Mine\\Edit.cshtml.cs",
+              "RelativeDocumentMoniker": "Sofia_Castro_DR4_AT\\Pages\\Mine\\Edit.cshtml.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\ESTUDOS\\C#\\Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT\\Pages\\Mine\\Edit.cshtml.cs",
+              "RelativeToolTip": "Sofia_Castro_DR4_AT\\Pages\\Mine\\Edit.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T02:45:26.237Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "UsuarioLogin.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\ESTUDOS\\C#\\Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT\\Models\\UsuarioLogin.cs",
+              "RelativeDocumentMoniker": "Sofia_Castro_DR4_AT\\Models\\UsuarioLogin.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\ESTUDOS\\C#\\Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT\\Models\\UsuarioLogin.cs",
+              "RelativeToolTip": "Sofia_Castro_DR4_AT\\Models\\UsuarioLogin.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T03:06:34.671Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Create.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\ESTUDOS\\C#\\Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT\\Pages\\Mine\\Create.cshtml.cs",
+              "RelativeDocumentMoniker": "Sofia_Castro_DR4_AT\\Pages\\Mine\\Create.cshtml.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\ESTUDOS\\C#\\Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT\\Pages\\Mine\\Create.cshtml.cs",
+              "RelativeToolTip": "Sofia_Castro_DR4_AT\\Pages\\Mine\\Create.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T02:45:26.05Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Cliente.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\ESTUDOS\\C#\\Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT\\Models\\Cliente.cs",
+              "RelativeDocumentMoniker": "Sofia_Castro_DR4_AT\\Models\\Cliente.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\ESTUDOS\\C#\\Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT\\Models\\Cliente.cs",
+              "RelativeToolTip": "Sofia_Castro_DR4_AT\\Models\\Cliente.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-28T18:47:11.119Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "PacoteTuristico.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\ESTUDOS\\C#\\Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT\\Models\\PacoteTuristico.cs",
+              "RelativeDocumentMoniker": "Sofia_Castro_DR4_AT\\Models\\PacoteTuristico.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\ESTUDOS\\C#\\Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT\\Models\\PacoteTuristico.cs",
+              "RelativeToolTip": "Sofia_Castro_DR4_AT\\Models\\PacoteTuristico.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAowCoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-28T18:50:40.868Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Destino.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\ESTUDOS\\C#\\Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT\\Models\\Destino.cs",
+              "RelativeDocumentMoniker": "Sofia_Castro_DR4_AT\\Models\\Destino.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\ESTUDOS\\C#\\Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT\\Models\\Destino.cs",
+              "RelativeToolTip": "Sofia_Castro_DR4_AT\\Models\\Destino.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAABNAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-28T18:49:11.665Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "ReservaDetails.cshtml",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\ESTUDOS\\C#\\Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT\\Pages\\Mine\\ReservaDetails.cshtml",
+              "RelativeDocumentMoniker": "Sofia_Castro_DR4_AT\\Pages\\Mine\\ReservaDetails.cshtml",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\ESTUDOS\\C#\\Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT\\Pages\\Mine\\ReservaDetails.cshtml",
+              "RelativeToolTip": "Sofia_Castro_DR4_AT\\Pages\\Mine\\ReservaDetails.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-30T01:24:58.062Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "ReservaDetails.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\ESTUDOS\\C#\\Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT\\Pages\\Mine\\ReservaDetails.cshtml.cs",
+              "RelativeDocumentMoniker": "Sofia_Castro_DR4_AT\\Pages\\Mine\\ReservaDetails.cshtml.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\ESTUDOS\\C#\\Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT\\Pages\\Mine\\ReservaDetails.cshtml.cs",
+              "RelativeToolTip": "Sofia_Castro_DR4_AT\\Pages\\Mine\\ReservaDetails.cshtml.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAgwCMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T01:26:07.191Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Desconto.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\ESTUDOS\\C#\\Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT\\Services\\Desconto.cs",
+              "RelativeDocumentMoniker": "Sofia_Castro_DR4_AT\\Services\\Desconto.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\ESTUDOS\\C#\\Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT\\Services\\Desconto.cs",
+              "RelativeToolTip": "Sofia_Castro_DR4_AT\\Services\\Desconto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-28T21:45:29.352Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "TesteEvento.cshtml",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\ESTUDOS\\C#\\Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT\\Pages\\Mine\\TesteEvento.cshtml",
+              "RelativeDocumentMoniker": "Sofia_Castro_DR4_AT\\Pages\\Mine\\TesteEvento.cshtml",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\ESTUDOS\\C#\\Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT\\Pages\\Mine\\TesteEvento.cshtml",
+              "RelativeToolTip": "Sofia_Castro_DR4_AT\\Pages\\Mine\\TesteEvento.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-29T02:13:58.483Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Reservas.txt",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\ESTUDOS\\C#\\Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT\\wwwroot\\files\\Reservas.txt",
+              "RelativeDocumentMoniker": "Sofia_Castro_DR4_AT\\wwwroot\\files\\Reservas.txt",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\ESTUDOS\\C#\\Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT\\wwwroot\\files\\Reservas.txt",
+              "RelativeToolTip": "Sofia_Castro_DR4_AT\\wwwroot\\files\\Reservas.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2025-09-30T01:55:42.714Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Logger.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\ESTUDOS\\C#\\Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT\\Services\\Logger.cs",
+              "RelativeDocumentMoniker": "Sofia_Castro_DR4_AT\\Services\\Logger.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\ESTUDOS\\C#\\Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT\\Services\\Logger.cs",
+              "RelativeToolTip": "Sofia_Castro_DR4_AT\\Services\\Logger.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-28T22:00:04.105Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "nota_20250929_224258.txt",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\ESTUDOS\\C#\\Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT\\wwwroot\\files\\nota_20250929_224258.txt",
+              "RelativeDocumentMoniker": "Sofia_Castro_DR4_AT\\wwwroot\\files\\nota_20250929_224258.txt",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\ESTUDOS\\C#\\Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT\\wwwroot\\files\\nota_20250929_224258.txt",
+              "RelativeToolTip": "Sofia_Castro_DR4_AT\\wwwroot\\files\\nota_20250929_224258.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2025-09-30T01:55:44.327Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "TesteLog.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\ESTUDOS\\C#\\Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT\\Pages\\Mine\\TesteLog.cshtml.cs",
+              "RelativeDocumentMoniker": "Sofia_Castro_DR4_AT\\Pages\\Mine\\TesteLog.cshtml.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\ESTUDOS\\C#\\Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT\\Pages\\Mine\\TesteLog.cshtml.cs",
+              "RelativeToolTip": "Sofia_Castro_DR4_AT\\Pages\\Mine\\TesteLog.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-29T01:20:42.554Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "TesteLog.cshtml",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\ESTUDOS\\C#\\Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT\\Pages\\Mine\\TesteLog.cshtml",
+              "RelativeDocumentMoniker": "Sofia_Castro_DR4_AT\\Pages\\Mine\\TesteLog.cshtml",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\ESTUDOS\\C#\\Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT\\Pages\\Mine\\TesteLog.cshtml",
+              "RelativeToolTip": "Sofia_Castro_DR4_AT\\Pages\\Mine\\TesteLog.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-29T01:20:33.853Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "CreateReserva.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\ESTUDOS\\C#\\Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT\\Pages\\Mine\\CreateReserva.cshtml.cs",
+              "RelativeDocumentMoniker": "Sofia_Castro_DR4_AT\\Pages\\Mine\\CreateReserva.cshtml.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\ESTUDOS\\C#\\Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT\\Pages\\Mine\\CreateReserva.cshtml.cs",
+              "RelativeToolTip": "Sofia_Castro_DR4_AT\\Pages\\Mine\\CreateReserva.cshtml.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAmwDAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-29T02:48:51.398Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "CreateReserva.cshtml",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\ESTUDOS\\C#\\Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT\\Pages\\Mine\\CreateReserva.cshtml",
+              "RelativeDocumentMoniker": "Sofia_Castro_DR4_AT\\Pages\\Mine\\CreateReserva.cshtml",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\ESTUDOS\\C#\\Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT\\Pages\\Mine\\CreateReserva.cshtml",
+              "RelativeToolTip": "Sofia_Castro_DR4_AT\\Pages\\Mine\\CreateReserva.cshtml",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAACYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-29T02:43:28.848Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "ViewNotes.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\ESTUDOS\\C#\\Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT\\Pages\\Mine\\ViewNotes.cshtml.cs",
+              "RelativeDocumentMoniker": "Sofia_Castro_DR4_AT\\Pages\\Mine\\ViewNotes.cshtml.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\ESTUDOS\\C#\\Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT\\Pages\\Mine\\ViewNotes.cshtml.cs",
+              "RelativeToolTip": "Sofia_Castro_DR4_AT\\Pages\\Mine\\ViewNotes.cshtml.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAuwC0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T01:40:16.947Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "ViewNotes.cshtml",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\ESTUDOS\\C#\\Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT\\Pages\\Mine\\ViewNotes.cshtml",
+              "RelativeDocumentMoniker": "Sofia_Castro_DR4_AT\\Pages\\Mine\\ViewNotes.cshtml",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\ESTUDOS\\C#\\Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT\\Pages\\Mine\\ViewNotes.cshtml",
+              "RelativeToolTip": "Sofia_Castro_DR4_AT\\Pages\\Mine\\ViewNotes.cshtml",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAACwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-30T01:39:30.405Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "CreatePacoteTuristico.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\ESTUDOS\\C#\\Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT\\Pages\\Mine\\CreatePacoteTuristico.cshtml.cs",
+              "RelativeDocumentMoniker": "Sofia_Castro_DR4_AT\\Pages\\Mine\\CreatePacoteTuristico.cshtml.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\ESTUDOS\\C#\\Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT\\Pages\\Mine\\CreatePacoteTuristico.cshtml.cs",
+              "RelativeToolTip": "Sofia_Castro_DR4_AT\\Pages\\Mine\\CreatePacoteTuristico.cshtml.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAcwDcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-29T03:36:41.732Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "CreatePacoteTuristico.cshtml",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\ESTUDOS\\C#\\Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT\\Pages\\Mine\\CreatePacoteTuristico.cshtml",
+              "RelativeDocumentMoniker": "Sofia_Castro_DR4_AT\\Pages\\Mine\\CreatePacoteTuristico.cshtml",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\ESTUDOS\\C#\\Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT\\Pages\\Mine\\CreatePacoteTuristico.cshtml",
+              "RelativeToolTip": "Sofia_Castro_DR4_AT\\Pages\\Mine\\CreatePacoteTuristico.cshtml",
+              "ViewState": "AgIAABwAAAAAAAAAAAAAADkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-29T03:36:07.295Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "CreateDestino.cshtml",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\ESTUDOS\\C#\\Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT\\Pages\\Mine\\CreateDestino.cshtml",
+              "RelativeDocumentMoniker": "Sofia_Castro_DR4_AT\\Pages\\Mine\\CreateDestino.cshtml",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\ESTUDOS\\C#\\Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT\\Pages\\Mine\\CreateDestino.cshtml",
+              "RelativeToolTip": "Sofia_Castro_DR4_AT\\Pages\\Mine\\CreateDestino.cshtml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABUAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-29T04:00:36.441Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "CreateDestino.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\ESTUDOS\\C#\\Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT\\Pages\\Mine\\CreateDestino.cshtml.cs",
+              "RelativeDocumentMoniker": "Sofia_Castro_DR4_AT\\Pages\\Mine\\CreateDestino.cshtml.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\ESTUDOS\\C#\\Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT\\Pages\\Mine\\CreateDestino.cshtml.cs",
+              "RelativeToolTip": "Sofia_Castro_DR4_AT\\Pages\\Mine\\CreateDestino.cshtml.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAADEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-29T04:00:47.394Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "TesteEvento.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\ESTUDOS\\C#\\Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT\\Pages\\Mine\\TesteEvento.cshtml.cs",
+              "RelativeDocumentMoniker": "Sofia_Castro_DR4_AT\\Pages\\Mine\\TesteEvento.cshtml.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\ESTUDOS\\C#\\Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT\\Pages\\Mine\\TesteEvento.cshtml.cs",
+              "RelativeToolTip": "Sofia_Castro_DR4_AT\\Pages\\Mine\\TesteEvento.cshtml.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAgwB4AAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-29T02:14:03.182Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "CalculoReserva.cshtml",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\ESTUDOS\\C#\\Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT\\Pages\\Mine\\CalculoReserva.cshtml",
+              "RelativeDocumentMoniker": "Sofia_Castro_DR4_AT\\Pages\\Mine\\CalculoReserva.cshtml",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\ESTUDOS\\C#\\Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT\\Pages\\Mine\\CalculoReserva.cshtml",
+              "RelativeToolTip": "Sofia_Castro_DR4_AT\\Pages\\Mine\\CalculoReserva.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-28T23:52:15.849Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "CalculoReserva.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\ESTUDOS\\C#\\Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT\\Pages\\Mine\\CalculoReserva.cshtml.cs",
+              "RelativeDocumentMoniker": "Sofia_Castro_DR4_AT\\Pages\\Mine\\CalculoReserva.cshtml.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\ESTUDOS\\C#\\Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT\\Pages\\Mine\\CalculoReserva.cshtml.cs",
+              "RelativeToolTip": "Sofia_Castro_DR4_AT\\Pages\\Mine\\CalculoReserva.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-28T23:52:18.414Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "CalculadoraReserva.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\ESTUDOS\\C#\\Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT\\Services\\CalculadoraReserva.cs",
+              "RelativeDocumentMoniker": "Sofia_Castro_DR4_AT\\Services\\CalculadoraReserva.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\ESTUDOS\\C#\\Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT\\Services\\CalculadoraReserva.cs",
+              "RelativeToolTip": "Sofia_Castro_DR4_AT\\Services\\CalculadoraReserva.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-28T22:34:05.043Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "Desconto.cshtml",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\ESTUDOS\\C#\\Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT\\Pages\\Mine\\Desconto.cshtml",
+              "RelativeDocumentMoniker": "Sofia_Castro_DR4_AT\\Pages\\Mine\\Desconto.cshtml",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\ESTUDOS\\C#\\Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT\\Pages\\Mine\\Desconto.cshtml",
+              "RelativeToolTip": "Sofia_Castro_DR4_AT\\Pages\\Mine\\Desconto.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-29T00:57:20.603Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "Desconto.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\ESTUDOS\\C#\\Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT\\Pages\\Mine\\Desconto.cshtml.cs",
+              "RelativeDocumentMoniker": "Sofia_Castro_DR4_AT\\Pages\\Mine\\Desconto.cshtml.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\ESTUDOS\\C#\\Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT\\Pages\\Mine\\Desconto.cshtml.cs",
+              "RelativeToolTip": "Sofia_Castro_DR4_AT\\Pages\\Mine\\Desconto.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-29T00:58:59.836Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\ESTUDOS\\C#\\Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT\\Pages\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Sofia_Castro_DR4_AT\\Pages\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\ESTUDOS\\C#\\Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT\\Pages\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Sofia_Castro_DR4_AT\\Pages\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAB4AAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-29T00:16:33.877Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\ESTUDOS\\C#\\Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT\\Pages\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "Sofia_Castro_DR4_AT\\Pages\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\ESTUDOS\\C#\\Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT\\Pages\\_ViewImports.cshtml",
+              "RelativeToolTip": "Sofia_Castro_DR4_AT\\Pages\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-29T00:16:21.377Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\ESTUDOS\\C#\\Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT\\Pages\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "Sofia_Castro_DR4_AT\\Pages\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\ESTUDOS\\C#\\Sofia_Castro_DR4_AT\\Sofia_Castro_DR4_AT\\Pages\\_ViewStart.cshtml",
+              "RelativeToolTip": "Sofia_Castro_DR4_AT\\Pages\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-29T00:16:19.616Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

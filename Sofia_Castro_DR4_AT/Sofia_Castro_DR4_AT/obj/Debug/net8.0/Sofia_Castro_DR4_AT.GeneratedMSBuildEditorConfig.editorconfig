@@ -1,0 +1,141 @@
+is_global = true
+build_property.TargetFramework = net8.0
+build_property.TargetFramework = net8.0
+build_property.TargetPlatformMinVersion = 
+build_property.TargetPlatformMinVersion = 
+build_property.UsingMicrosoftNETSdkWeb = true
+build_property.UsingMicrosoftNETSdkWeb = true
+build_property.ProjectTypeGuids = 
+build_property.ProjectTypeGuids = 
+build_property.InvariantGlobalization = 
+build_property.InvariantGlobalization = 
+build_property.PlatformNeutralAssembly = 
+build_property.PlatformNeutralAssembly = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property.RootNamespace = Sofia_Castro_DR4_AT
+build_property.RootNamespace = Sofia_Castro_DR4_AT
+build_property.ProjectDir = C:\Users\Admin\Desktop\ESTUDOS\C#\Sofia_Castro_DR4_AT\Sofia_Castro_DR4_AT\
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+build_property.RazorLangVersion = 8.0
+build_property.SupportLocalizedComponentNames = 
+build_property.GenerateRazorMetadataSourceChecksumAttributes = 
+build_property.MSBuildProjectDirectory = C:\Users\Admin\Desktop\ESTUDOS\C#\Sofia_Castro_DR4_AT\Sofia_Castro_DR4_AT
+build_property._RazorSourceGeneratorDebug = 
+build_property.EffectiveAnalysisLevelStyle = 8.0
+build_property.EnableCodeStyleSeverity = 
+
+[C:/Users/Admin/Desktop/ESTUDOS/C\#/Sofia_Castro_DR4_AT/Sofia_Castro_DR4_AT/Pages/Error.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRXJyb3IuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Admin/Desktop/ESTUDOS/C\#/Sofia_Castro_DR4_AT/Sofia_Castro_DR4_AT/Pages/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Admin/Desktop/ESTUDOS/C\#/Sofia_Castro_DR4_AT/Sofia_Castro_DR4_AT/Pages/Mine/CalculoReserva.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcTWluZVxDYWxjdWxvUmVzZXJ2YS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Admin/Desktop/ESTUDOS/C\#/Sofia_Castro_DR4_AT/Sofia_Castro_DR4_AT/Pages/Mine/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcTWluZVxDcmVhdGUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Admin/Desktop/ESTUDOS/C\#/Sofia_Castro_DR4_AT/Sofia_Castro_DR4_AT/Pages/Mine/CreateDestino.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcTWluZVxDcmVhdGVEZXN0aW5vLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Admin/Desktop/ESTUDOS/C\#/Sofia_Castro_DR4_AT/Sofia_Castro_DR4_AT/Pages/Mine/CreatePacoteTuristico.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcTWluZVxDcmVhdGVQYWNvdGVUdXJpc3RpY28uY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Admin/Desktop/ESTUDOS/C\#/Sofia_Castro_DR4_AT/Sofia_Castro_DR4_AT/Pages/Mine/CreateReserva.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcTWluZVxDcmVhdGVSZXNlcnZhLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Admin/Desktop/ESTUDOS/C\#/Sofia_Castro_DR4_AT/Sofia_Castro_DR4_AT/Pages/Mine/Delete.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcTWluZVxEZWxldGUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Admin/Desktop/ESTUDOS/C\#/Sofia_Castro_DR4_AT/Sofia_Castro_DR4_AT/Pages/Mine/Desconto.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcTWluZVxEZXNjb250by5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Admin/Desktop/ESTUDOS/C\#/Sofia_Castro_DR4_AT/Sofia_Castro_DR4_AT/Pages/Mine/Details.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcTWluZVxEZXRhaWxzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Admin/Desktop/ESTUDOS/C\#/Sofia_Castro_DR4_AT/Sofia_Castro_DR4_AT/Pages/Mine/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcTWluZVxFZGl0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Admin/Desktop/ESTUDOS/C\#/Sofia_Castro_DR4_AT/Sofia_Castro_DR4_AT/Pages/Mine/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcTWluZVxJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Admin/Desktop/ESTUDOS/C\#/Sofia_Castro_DR4_AT/Sofia_Castro_DR4_AT/Pages/Mine/Login.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcTWluZVxMb2dpbi5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Admin/Desktop/ESTUDOS/C\#/Sofia_Castro_DR4_AT/Sofia_Castro_DR4_AT/Pages/Mine/ReservaDetails.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcTWluZVxSZXNlcnZhRGV0YWlscy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Admin/Desktop/ESTUDOS/C\#/Sofia_Castro_DR4_AT/Sofia_Castro_DR4_AT/Pages/Mine/TesteEvento.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcTWluZVxUZXN0ZUV2ZW50by5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Admin/Desktop/ESTUDOS/C\#/Sofia_Castro_DR4_AT/Sofia_Castro_DR4_AT/Pages/Mine/TesteLog.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcTWluZVxUZXN0ZUxvZy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Admin/Desktop/ESTUDOS/C\#/Sofia_Castro_DR4_AT/Sofia_Castro_DR4_AT/Pages/Mine/ViewNotes.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcTWluZVxWaWV3Tm90ZXMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Admin/Desktop/ESTUDOS/C\#/Sofia_Castro_DR4_AT/Sofia_Castro_DR4_AT/Pages/Privacy.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcUHJpdmFjeS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Admin/Desktop/ESTUDOS/C\#/Sofia_Castro_DR4_AT/Sofia_Castro_DR4_AT/Pages/Shared/_ValidationScriptsPartial.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcU2hhcmVkXF9WYWxpZGF0aW9uU2NyaXB0c1BhcnRpYWwuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Admin/Desktop/ESTUDOS/C\#/Sofia_Castro_DR4_AT/Sofia_Castro_DR4_AT/Pages/_ViewImports.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcX1ZpZXdJbXBvcnRzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Admin/Desktop/ESTUDOS/C\#/Sofia_Castro_DR4_AT/Sofia_Castro_DR4_AT/Pages/_ViewStart.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcX1ZpZXdTdGFydC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Admin/Desktop/ESTUDOS/C\#/Sofia_Castro_DR4_AT/Sofia_Castro_DR4_AT/Views/PacoteTuristicoes/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUGFjb3RlVHVyaXN0aWNvZXNcQ3JlYXRlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Admin/Desktop/ESTUDOS/C\#/Sofia_Castro_DR4_AT/Sofia_Castro_DR4_AT/Views/PacoteTuristicoes/Delete.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUGFjb3RlVHVyaXN0aWNvZXNcRGVsZXRlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Admin/Desktop/ESTUDOS/C\#/Sofia_Castro_DR4_AT/Sofia_Castro_DR4_AT/Views/PacoteTuristicoes/Details.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUGFjb3RlVHVyaXN0aWNvZXNcRGV0YWlscy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Admin/Desktop/ESTUDOS/C\#/Sofia_Castro_DR4_AT/Sofia_Castro_DR4_AT/Views/PacoteTuristicoes/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUGFjb3RlVHVyaXN0aWNvZXNcRWRpdC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Admin/Desktop/ESTUDOS/C\#/Sofia_Castro_DR4_AT/Sofia_Castro_DR4_AT/Views/PacoteTuristicoes/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUGFjb3RlVHVyaXN0aWNvZXNcSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Admin/Desktop/ESTUDOS/C\#/Sofia_Castro_DR4_AT/Sofia_Castro_DR4_AT/Views/Shared/_ValidationScriptsPartial.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9WYWxpZGF0aW9uU2NyaXB0c1BhcnRpYWwuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Admin/Desktop/ESTUDOS/C\#/Sofia_Castro_DR4_AT/Sofia_Castro_DR4_AT/Pages/Shared/_Layout.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcU2hhcmVkXF9MYXlvdXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = b-p0sl7xg1oh

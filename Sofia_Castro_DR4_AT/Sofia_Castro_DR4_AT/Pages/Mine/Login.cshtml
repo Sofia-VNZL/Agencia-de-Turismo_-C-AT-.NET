@@ -1,0 +1,28 @@
+﻿@page
+@model Sofia_Castro_DR4_AT.Pages.Mine.LoginModel
+@{
+}
+
+
+<h2>Login</h2>
+
+<form method="post">
+    <div>
+        <label>Usuário</label>
+        <input asp-for="Usuario.Nome" class="form-control" />
+    </div>
+    <br />
+    <div>
+        <label>Senha</label>
+        <input asp-for="Usuario.Senha" type="password" class="form-control" />
+    </div>
+    <br />
+    <br />
+    <button type="submit" class="btn btn-primary">Entrar</button>
+</form>
+
+@if (!string.IsNullOrEmpty(Model.Mensagem))
+{
+    <div class="alert alert-danger">@Model.Mensagem</div>
+}
+
